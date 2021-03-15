@@ -21,7 +21,7 @@ private _sounds = (configProperties [configFile >> "CfgSounds","isClass _x",true
 // Grid dialog
 private _sounds = (configProperties [configFile >> "CfgSounds","isClass _x",true]) apply {configName _x};
 
-[[10,20],[
+[[10,15],[
 	[[0,0,10,1],"STRUCTUREDTEXT","<t align='center'>Sound Sampler</t>",sdf_profileRGBA],
 	[[0,1,10,13],"LISTNBOX","",[_sounds,0,_sounds,{playSound (_this # 0)}],false],
 	[[0,14,10,1],"BUTTON","CLOSE",{{systemChat str _this} call sdf_fnc_close}]
