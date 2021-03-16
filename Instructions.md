@@ -52,7 +52,7 @@ If you're packaging SDF as a component inside your mod, setup "$PBOPREFIX$", "co
 
 SDF has 2 dialog formats to choose from, **List** and **Grid**.
 
-The **List** format is simple and straightforward to use. All controls will be positioned according to their order of creation. A *title bar* and *cancel* and *confirm buttons* are automatically created. This format is great for simple I/O applications.
+The **List** format is simple and straightforward to use. All controls will be positioned according to their order of creation. A *title bar* and *cancel* and *confirm* buttons are automatically created. This format is great for simple I/O applications.
 
 The **Grid** format allows more advanced placement and sizing of the dialog and controls. This format opens up more possibilities and customization, but takes more time to setup. The coordinates are based on a custom UI grid, so only basic math is required to position your controls.
 
