@@ -40,9 +40,11 @@
 
 ## Introduction
 
+The **Simplex Dialog Framework** aims to simplify UI creation for mission makers and modders, while still allowing more advanced control over specific controls. SDF was inspired by the dynamic dialog functions from [Zeus Enhanced](https://zen-mod.github.io/ZEN/#/frameworks/dynamic_dialog) and [Achilles](https://github.com/ArmaAchilles/Achilles/wiki/Custom-Modules#dynamic-dialogs).
+
 SDF may be included in your mission folder, or packaged inside your mod following the CBA naming scheme (PREFIX_SDF).
 
-If you're using the mission script, just use the "SDF" tag for all functions. For example: "SDF_fnc_dialog"
+If you're using the mission script version, just use the "SDF" tag for all functions. For example: `SDF_fnc_dialog`
 
 If you're packaging SDF as a component inside your mod, setup "$PBOPREFIX$", "config.cpp", and "script_component.hpp" files accordingly.
 
