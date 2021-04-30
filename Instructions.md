@@ -350,7 +350,7 @@ Returns: Selected position <ARRAY>
 A map control to select an rectangular area
 
 Value data: [brush, color] <ARRAY>
-Returns: Area array [center,width,height,is] <ARRAY>
+Returns: Area array [center,width,height,isRectangle] <ARRAY>
 ```
 
 ##### MAP3
@@ -358,7 +358,7 @@ Returns: Area array [center,width,height,is] <ARRAY>
 A map control to select an elliptical area
 
 Value data: [brush, color] <ARRAY>
-Returns: Area array [] <ARRAY>
+Returns: Area array [center,width,height,isRectangle] <ARRAY>
 ```
 
 ##### MAP4
