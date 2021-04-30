@@ -39,6 +39,7 @@
 	* [MAP2](#MAP2)
 	* [MAP3](#MAP3)
 	* [MAP4](#MAP4)
+    * [GROUP](#GROUP)
 
 ## Introduction
 
@@ -215,7 +216,7 @@ Value data: [rows, default selection, control height, return data, onDoubleClick
 Returns: Selection index or return data if defined <SCALAR | ANY>
 ```
 
-##### BUTTON (or BUTTON1)
+##### BUTTON _or_ BUTTON1
 ```
 A single button
 
@@ -239,7 +240,7 @@ Value data: [tree, control height, bool: return path or data] <ARRAY>
 Returns: Selection data or tree path <STRING | ARRAY>
 ```
 
-##### CARGOBOX (or CARGOBOX1)
+##### CARGOBOX _or_ CARGOBOX1
 ```
 Side-by-side listboxes where items can be added from the "store" to "cargo"
 
@@ -313,7 +314,7 @@ Value data: [rows, default selection, control height, return data, onDoubleClick
 Returns: Selection index or return data if defined <SCALAR | ANY>
 ```
 
-##### BUTTON (or BUTTON1)
+##### BUTTON _or_ BUTTON1
 ```
 A single button with horizontally centered text
 
@@ -337,7 +338,7 @@ Value data: [tree, control height, bool: return path or data] <ARRAY>
 Returns: Selection data or tree path <STRING | ARRAY>
 ```
 
-##### MAP (or MAP1)
+##### MAP _or_ MAP1
 ```
 A map control to select a single position
 
@@ -366,5 +367,13 @@ Returns: Area array [center,width,height,isRectangle] <ARRAY>
 A map control allowing custom initiation code for advanced users
 
 Value data: Init <CODE>
+Returns: <ANY>
+```
+
+##### GROUP
+```
+Control group (WIP)
+
+Value data: Control content <ARRAY>
 Returns: <ANY>
 ```
