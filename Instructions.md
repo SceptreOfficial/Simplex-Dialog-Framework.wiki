@@ -337,7 +337,7 @@ Value data: [tree, control height, bool: return path or data] <ARRAY>
 Returns: Selection data or tree path <STRING | ARRAY>
 ```
 
-##### MAP
+##### MAP _(MAP1)_
 ```
 A map control to select a single position
 
