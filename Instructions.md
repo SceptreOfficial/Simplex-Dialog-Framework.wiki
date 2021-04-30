@@ -215,7 +215,7 @@ Value data: [rows, default selection, control height, return data, onDoubleClick
 Returns: Selection index or return data if defined <SCALAR | ANY>
 ```
 
-##### BUTTON
+##### BUTTON (or BUTTON1)
 ```
 A single button
 
@@ -239,7 +239,7 @@ Value data: [tree, control height, bool: return path or data] <ARRAY>
 Returns: Selection data or tree path <STRING | ARRAY>
 ```
 
-##### CARGOBOX
+##### CARGOBOX (or CARGOBOX1)
 ```
 Side-by-side listboxes where items can be added from the "store" to "cargo"
 
@@ -313,7 +313,7 @@ Value data: [rows, default selection, control height, return data, onDoubleClick
 Returns: Selection index or return data if defined <SCALAR | ANY>
 ```
 
-##### BUTTON
+##### BUTTON (or BUTTON1)
 ```
 A single button with horizontally centered text
 
@@ -337,7 +337,7 @@ Value data: [tree, control height, bool: return path or data] <ARRAY>
 Returns: Selection data or tree path <STRING | ARRAY>
 ```
 
-##### MAP _(MAP1)_
+##### MAP (or MAP1)
 ```
 A map control to select a single position
 
