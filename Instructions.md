@@ -342,27 +342,19 @@ Returns: Selection data or tree path <STRING | ARRAY>
 ```
 A map control to select a single position
 
-Value data: [marker type, text, color, angle, size] <ARRAY>
+Value data: [position, marker type, text, color, angle, size] <ARRAY>
 Returns: Selected position <ARRAY>
 ```
 
 ##### MAP2
 ```
-A map control to select an rectangular area
+A map control to select an area
 
-Value data: [brush, color] <ARRAY>
+Value data: [area array, brush, color] <ARRAY>
 Returns: Area array [center,width,height,isRectangle] <ARRAY>
 ```
 
 ##### MAP3
-```
-A map control to select an elliptical area
-
-Value data: [brush, color] <ARRAY>
-Returns: Area array [center,width,height,isRectangle] <ARRAY>
-```
-
-##### MAP4
 ```
 A map control allowing custom initiation code for advanced users
 
