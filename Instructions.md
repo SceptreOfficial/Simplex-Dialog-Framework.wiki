@@ -19,7 +19,7 @@
 	* [SLIDER](#SLIDER)
 	* [COMBOBOX](#COMBOBOX)
 	* [LISTNBOX](#LISTNBOX)
-	* [BUTTON](#BUTTONorBUTTON1)
+	* [BUTTON](#button-or-button1)
 	* [BUTTON2](#BUTTON2)
 	* [TREE](#TREE)
 	* [CARGOBOX](#cargobox-or-cargobox1)
