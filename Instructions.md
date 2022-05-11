@@ -36,9 +36,6 @@
 	* [BUTTON2](#BUTTON2-1)
 	* [TREE](#TREE-1)
 	* [MAP](#MAP)
-	* [MAP2](#MAP2)
-	* [MAP3](#MAP3)
-	* [MAP4](#MAP4)
     * [GROUP](#GROUP)
 
 ## Introduction
@@ -338,28 +335,12 @@ Value data: [tree, control height, bool: return path or data] <ARRAY>
 Returns: Selection data or tree path <STRING | ARRAY>
 ```
 
-##### MAP _or_ MAP1
+##### MAP
 ```
 A map control to select a single position
 
-Value data: [position, marker type, text, color, angle, size] <ARRAY>
-Returns: Selected position <ARRAY>
-```
-
-##### MAP2
-```
-A map control to select an area
-
-Value data: [area array, brush, color] <ARRAY>
-Returns: Area array [center,width,height,isRectangle] <ARRAY>
-```
-
-##### MAP3
-```
-A map control allowing custom initiation code for advanced users
-
-Value data: Init <CODE>
-Returns: <ANY>
+Value data: [point data, area data, line data, map mode] <ARRAY>
+Returns: points array, area array, or line path array
 ```
 
 ##### GROUP
